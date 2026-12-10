@@ -27,3 +27,13 @@
 5. Open http://localhost:3000 and you should see "Hello from shared".
 
 TR: Node.js 22 LTS veya üstünü ve pnpm'i kurun, `pnpm install` ardından `pnpm dev` çalıştırın, sonra http://localhost:3000 adresini açın.
+
+## Supabase development / Supabase geliştirme
+
+1. Install and open Docker Desktop, then run `pnpm install` and `pnpm supabase start` from the repository root. The first start downloads the container images.
+2. Open Studio at the URL printed by the CLI (normally http://localhost:54323).
+3. Copy `apps/web/.env.example` to `apps/web/.env.local`. Set `NEXT_PUBLIC_SUPABASE_URL` to the local API URL (normally `http://127.0.0.1:54321`) and `NEXT_PUBLIC_SUPABASE_ANON_KEY` to the local publishable or anon key from the CLI. Keep the service-role key, secret key and database password out of both the app and Git.
+4. Run `pnpm dev` and visit http://localhost:3000. The home page shows **Supabase connected** when the Auth health endpoint responds successfully.
+5. Run `pnpm supabase stop` and reload the page. It should show **Supabase unavailable**. Run `pnpm supabase start` to resume local development.
+
+For the hosted setup, the repository owner creates `marketplace-profit-tool` in Central EU (Frankfurt) and stores its database password in the team's password manager. With access to the hosted project, use `pnpm supabase login` and `pnpm supabase link --project-ref <project-ref>` from the repository root. Keep the web app on local Supabase during development.
