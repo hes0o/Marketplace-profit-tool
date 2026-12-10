@@ -1,0 +1,43 @@
+{
+  "totalElements": 1,
+  "totalPages": 1,
+  "page": 0,
+  "size": 1,
+  "content": [
+    {
+      "orderNumber": "ORDER-EXAMPLE-001",
+      "supplierId": 100000,
+      "shipmentPackageId": 1000000001,
+      "orderDate": 1770000000000,
+      "currencyCode": "TRY",
+      "packageGrossAmount": 499.9,
+      "packageSellerDiscount": 0,
+      "packageTyDiscount": 0,
+      "packageTotalDiscount": 0,
+      "packageTotalPrice": 499.9,
+      "lastModifiedDate": 1770000100000,
+      "shipmentPackageStatus": "Delivered",
+      "status": "Delivered",
+      "lines": [
+        {
+          "quantity": 1,
+          "stockCode": "SKU-EXAMPLE",
+          "productName": "Example product",
+          "contentId": 123456,
+          "sellerId": 100000,
+          "lineGrossAmount": 499.9,
+          "lineTotalDiscount": 0,
+          "lineSellerDiscount": 0,
+          "lineTyDiscount": 0,
+          "currencyCode": "TRY",
+          "lineId": 476500001,
+          "vatRate": 20,
+          "barcode": "8680000000000",
+          "orderLineItemStatusName": "Delivered",
+          "lineUnitPrice": 499.9,
+          "commission": 13
+        }
+      ]
+    }
+  ]
+}

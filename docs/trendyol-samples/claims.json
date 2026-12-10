@@ -1,0 +1,43 @@
+{
+  "totalElements": 1,
+  "totalPages": 1,
+  "page": 0,
+  "size": 1,
+  "content": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "claimId": "00000000-0000-4000-8000-000000000001",
+      "orderNumber": "ORDER-EXAMPLE-001",
+      "claimDate": 1770000200000,
+      "orderShipmentPackageId": 1000000001,
+      "items": [
+        {
+          "orderLine": {
+            "id": 476500101,
+            "productName": "Example product",
+            "barcode": "8680000000000",
+            "merchantSku": "SKU-EXAMPLE",
+            "price": 499.9,
+            "vatRate": 20,
+            "productCategory": "Example category"
+          },
+          "claimItems": [
+            {
+              "id": "00000000-0000-4000-8000-000000000002",
+              "orderLineItemId": 476500102,
+              "customerClaimItemReason": {
+                "id": "451",
+                "name": "Other",
+                "code": "UNFIT"
+              },
+              "claimItemStatus": {
+                "name": "Created"
+              },
+              "resolved": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
