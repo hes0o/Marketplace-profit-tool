@@ -1,0 +1,35 @@
+{
+  "totalElements": 1,
+  "totalPages": 1,
+  "page": 0,
+  "size": 1,
+  "content": [
+    {
+      "contentId": 123456,
+      "productMainId": "PRODUCT-GROUP-EXAMPLE",
+      "title": "Example product",
+      "lastModifiedDate": 1770000000000,
+      "variants": [
+        {
+          "variantId": 1234567,
+          "supplierId": 100000,
+          "barcode": "8680000000000",
+          "commission": 13,
+          "onSale": true,
+          "stock": {
+            "lastModifiedDate": 1770000000000,
+            "quantity": 8
+          },
+          "price": {
+            "salePrice": 499.9,
+            "listPrice": 599.9
+          },
+          "vatRate": 20,
+          "sellerCreatedDate": 1760000000000,
+          "sellerModifiedDate": 1770000000000,
+          "archived": false
+        }
+      ]
+    }
+  ]
+}
