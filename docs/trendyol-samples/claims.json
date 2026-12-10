@@ -1,0 +1,49 @@
+{
+  "totalElements": 2099,
+  "totalPages": 2099,
+  "page": 0,
+  "size": 1,
+  "content": [
+    {
+      "id": "f9da2317-876b-4b86-b8f7-0535c3b65731",
+      "claimId": "f9da2317-876b-4b86-b8f7-0535c3b65731",
+      "orderNumber": "65745805",
+      "orderDate": 1524826343886,
+      "claimDate": 1525844162827,
+      "orderShipmentPackageId": 3853354,
+      "items": [
+        {
+          "orderLine": {
+            "id": 28717254,
+            "barcode": "99999999999",
+            "price": 12.95,
+            "vatRate": 8
+          },
+          "claimItems": [
+            {
+              "id": "b71461e3-d1a0-4c1d-9a6d-18ecbcb5158c",
+              "orderLineItemId": 29815493,
+              "customerClaimItemReason": {
+                "name": "Beden uymama",
+                "externalReasonId": 23,
+                "code": "UNFIT"
+              },
+              "trendyolClaimItemReason": {
+                "name": "Beden uymama",
+                "externalReasonId": 23,
+                "code": "UNFIT"
+              },
+              "claimItemStatus": {
+                "name": "Created"
+              },
+              "resolved": false,
+              "autoAccepted": false,
+              "acceptedBySeller": true
+            }
+          ]
+        }
+      ],
+      "lastModifiedDate": 1723275767111
+    }
+  ]
+}

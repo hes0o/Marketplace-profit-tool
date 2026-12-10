@@ -1,0 +1,34 @@
+{
+  "totalElements": 1,
+  "totalPages": 1,
+  "page": 0,
+  "size": 1,
+  "content": [
+    {
+      "orderNumber": "10654411111",
+      "shipmentPackageId": 3330111111,
+      "orderDate": 1762253333685,
+      "status": "Delivered",
+      "packageGrossAmount": 498.9,
+      "packageSellerDiscount": 0,
+      "packageTyDiscount": 0,
+      "packageTotalDiscount": 0,
+      "lines": [
+        {
+          "quantity": 1,
+          "contentId": 1239111111,
+          "lineId": 4765111111,
+          "barcode": "8683772071724",
+          "lineGrossAmount": 498.9,
+          "lineTotalDiscount": 0,
+          "lineSellerDiscount": 0,
+          "lineTyDiscount": 0,
+          "vatRate": 20,
+          "lineUnitPrice": 498.9,
+          "commission": 13
+        }
+      ],
+      "currencyCode": "TRY"
+    }
+  ]
+}

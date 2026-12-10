@@ -1,0 +1,31 @@
+{
+  "totalElements": 1,
+  "totalPages": 1,
+  "page": 0,
+  "size": 20,
+  "nextPageToken": "example-token",
+  "content": [
+    {
+      "contentId": 12715815,
+      "productMainId": "12613876842A60",
+      "title": "Açık Gri T-Shirt",
+      "variants": [
+        {
+          "variantId": 70228905,
+          "supplierId": 99999999,
+          "barcode": "12613876842A60",
+          "commission": 7.83,
+          "stock": {
+            "quantity": 0
+          },
+          "price": {
+            "salePrice": 222,
+            "listPrice": 222,
+            "priceSeenByCustomer": 169
+          },
+          "vatRate": 0
+        }
+      ]
+    }
+  ]
+}
