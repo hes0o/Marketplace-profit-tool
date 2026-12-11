@@ -1,0 +1,113 @@
+{
+  "totalElements": 3,
+  "totalPages": 1,
+  "page": 0,
+  "size": 3,
+  "content": [
+    {
+      "id": "00000000-0000-4000-8000-000000000011",
+      "claimId": "00000000-0000-4000-8000-000000000011",
+      "orderNumber": "MOCK-ORDER-004",
+      "claimDate": 1796248800000,
+      "orderShipmentPackageId": 1000001004,
+      "items": [
+        {
+          "orderLine": {
+            "id": 476501031,
+            "productName": "Pocket Notebook Set",
+            "barcode": "8689999900004",
+            "merchantSku": "MOCK-SKU-4",
+            "price": 159.9,
+            "vatRate": 10,
+            "productCategory": "Stationery"
+          },
+          "claimItems": [
+            {
+              "id": "00000000-0000-4000-8000-000000000021",
+              "orderLineItemId": 476500031,
+              "customerClaimItemReason": {
+                "id": "451",
+                "name": "Does not fit",
+                "code": "UNFIT"
+              },
+              "claimItemStatus": {
+                "name": "Created"
+              },
+              "resolved": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000012",
+      "claimId": "00000000-0000-4000-8000-000000000012",
+      "orderNumber": "MOCK-ORDER-010",
+      "claimDate": 1794434400000,
+      "orderShipmentPackageId": 1000001010,
+      "items": [
+        {
+          "orderLine": {
+            "id": 476501092,
+            "productName": "Canvas Tote",
+            "barcode": "8689999900001",
+            "merchantSku": "MOCK-SKU-1",
+            "price": 249.9,
+            "vatRate": 20,
+            "productCategory": "Bags"
+          },
+          "claimItems": [
+            {
+              "id": "00000000-0000-4000-8000-000000000022",
+              "orderLineItemId": 476500092,
+              "customerClaimItemReason": {
+                "id": "452",
+                "name": "Changed mind",
+                "code": "CHANGE_MIND"
+              },
+              "claimItemStatus": {
+                "name": "Accepted"
+              },
+              "resolved": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000013",
+      "claimId": "00000000-0000-4000-8000-000000000013",
+      "orderNumber": "MOCK-ORDER-017",
+      "claimDate": 1792317600000,
+      "orderShipmentPackageId": 1000001017,
+      "items": [
+        {
+          "orderLine": {
+            "id": 476501161,
+            "productName": "Bamboo Desk Organizer",
+            "barcode": "8689999900002",
+            "merchantSku": "MOCK-SKU-2",
+            "price": 379.5,
+            "vatRate": 20,
+            "productCategory": "Desk Accessories"
+          },
+          "claimItems": [
+            {
+              "id": "00000000-0000-4000-8000-000000000023",
+              "orderLineItemId": 476500161,
+              "customerClaimItemReason": {
+                "id": "453",
+                "name": "Damaged item",
+                "code": "DAMAGED"
+              },
+              "claimItemStatus": {
+                "name": "Rejected"
+              },
+              "resolved": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

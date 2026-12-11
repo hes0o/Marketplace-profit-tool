@@ -7,6 +7,10 @@
     {
       "contentId": 123456,
       "productMainId": "PRODUCT-GROUP-EXAMPLE",
+      "category": {
+        "id": 50101,
+        "name": "Example category"
+      },
       "title": "Example product",
       "lastModifiedDate": 1770000000000,
       "variants": [
