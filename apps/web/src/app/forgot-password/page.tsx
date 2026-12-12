@@ -1,18 +1,16 @@
 import Link from "next/link";
 import { requestPasswordReset } from "@/app/auth/actions";
-import { AuthField, AuthNotice, AuthPage, AuthSubmit, queryValue } from "@/app/auth/auth-ui";
+import { AuthField, AuthPage, AuthQueryNotice, AuthSubmit, type AuthSearchParams } from "@/app/auth/auth-ui";
 
 type PageProps = {
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
+  searchParams: AuthSearchParams;
 };
 
-export default async function ForgotPasswordPage({ searchParams }: PageProps) {
-  const params = await searchParams;
-
+export default function ForgotPasswordPage({ searchParams }: PageProps) {
   return (
     <AuthPage title="Şifremi unuttum">
       <p className="text-sm text-slate-600">Şifre sıfırlama bağlantısı almak için e-posta adresinizi girin.</p>
-      <AuthNotice error={queryValue(params, "error")} success={queryValue(params, "success")} />
+      <AuthQueryNotice searchParams={searchParams} />
       <form action={requestPasswordReset} className="space-y-5">
         <AuthField name="email" label="E-posta" type="email" autoComplete="email" />
         <AuthSubmit>Sıfırlama bağlantısı gönder</AuthSubmit>
