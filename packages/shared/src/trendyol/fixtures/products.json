@@ -1,0 +1,163 @@
+{
+  "totalElements": 5,
+  "totalPages": 1,
+  "page": 0,
+  "size": 5,
+  "content": [
+    {
+      "contentId": 120001,
+      "productMainId": "MOCK-PRODUCT-1",
+      "category": {
+        "id": 50101,
+        "name": "Bags"
+      },
+      "title": "Canvas Tote",
+      "lastModifiedDate": 1796810400000,
+      "variants": [
+        {
+          "variantId": 130001,
+          "supplierId": 100000,
+          "barcode": "8689999900001",
+          "commission": 13,
+          "onSale": true,
+          "stock": {
+            "lastModifiedDate": 1796896800000,
+            "quantity": 8
+          },
+          "price": {
+            "salePrice": 249.9,
+            "listPrice": 299.9
+          },
+          "vatRate": 20,
+          "sellerCreatedDate": 1790503200000,
+          "sellerModifiedDate": 1796810400000,
+          "archived": false
+        }
+      ]
+    },
+    {
+      "contentId": 120002,
+      "productMainId": "MOCK-PRODUCT-2",
+      "category": {
+        "id": 50102,
+        "name": "Desk Accessories"
+      },
+      "title": "Bamboo Desk Organizer",
+      "lastModifiedDate": 1796724000000,
+      "variants": [
+        {
+          "variantId": 130002,
+          "supplierId": 100000,
+          "barcode": "8689999900002",
+          "commission": 17,
+          "onSale": true,
+          "stock": {
+            "lastModifiedDate": 1796810400000,
+            "quantity": 13
+          },
+          "price": {
+            "salePrice": 379.5,
+            "listPrice": 429.5
+          },
+          "vatRate": 20,
+          "sellerCreatedDate": 1790416800000,
+          "sellerModifiedDate": 1796724000000,
+          "archived": false
+        }
+      ]
+    },
+    {
+      "contentId": 120003,
+      "productMainId": "MOCK-PRODUCT-3",
+      "category": {
+        "id": 50103,
+        "name": "Drinkware"
+      },
+      "title": "Insulated Travel Mug",
+      "lastModifiedDate": 1796637600000,
+      "variants": [
+        {
+          "variantId": 130003,
+          "supplierId": 100000,
+          "barcode": "8689999900003",
+          "commission": 11,
+          "onSale": true,
+          "stock": {
+            "lastModifiedDate": 1796724000000,
+            "quantity": 18
+          },
+          "price": {
+            "salePrice": 549.9,
+            "listPrice": 599.9
+          },
+          "vatRate": 20,
+          "sellerCreatedDate": 1790330400000,
+          "sellerModifiedDate": 1796637600000,
+          "archived": false
+        }
+      ]
+    },
+    {
+      "contentId": 120004,
+      "productMainId": "MOCK-PRODUCT-4",
+      "category": {
+        "id": 50104,
+        "name": "Stationery"
+      },
+      "title": "Pocket Notebook Set",
+      "lastModifiedDate": 1796551200000,
+      "variants": [
+        {
+          "variantId": 130004,
+          "supplierId": 100000,
+          "barcode": "8689999900004",
+          "commission": 8,
+          "onSale": true,
+          "stock": {
+            "lastModifiedDate": 1796637600000,
+            "quantity": 23
+          },
+          "price": {
+            "salePrice": 159.9,
+            "listPrice": 209.9
+          },
+          "vatRate": 10,
+          "sellerCreatedDate": 1790244000000,
+          "sellerModifiedDate": 1796551200000,
+          "archived": false
+        }
+      ]
+    },
+    {
+      "contentId": 120005,
+      "productMainId": "MOCK-PRODUCT-5",
+      "category": {
+        "id": 50105,
+        "name": "Gift Packaging"
+      },
+      "title": "Cotton Gift Pouch",
+      "lastModifiedDate": 1796464800000,
+      "variants": [
+        {
+          "variantId": 130005,
+          "supplierId": 100000,
+          "barcode": "8689999900005",
+          "commission": 15,
+          "onSale": true,
+          "stock": {
+            "lastModifiedDate": 1796551200000,
+            "quantity": 28
+          },
+          "price": {
+            "salePrice": 109.5,
+            "listPrice": 159.5
+          },
+          "vatRate": 20,
+          "sellerCreatedDate": 1790157600000,
+          "sellerModifiedDate": 1796464800000,
+          "archived": false
+        }
+      ]
+    }
+  ]
+}
