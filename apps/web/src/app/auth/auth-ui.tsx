@@ -1,4 +1,6 @@
-import type { ReactNode } from "react";
+import { Suspense, type ReactNode } from "react";
+
+export type AuthSearchParams = Promise<Record<string, string | string[] | undefined>>;
 
 const errorMessages: Record<string, string> = {
   configuration: "Supabase ayarı eksik. apps/web/.env.local dosyasını yapılandırın.",
@@ -89,6 +91,19 @@ export function AuthNotice({ error, success }: { error?: string; success?: strin
   }
 
   return null;
+}
+
+export function AuthQueryNotice({ searchParams }: { searchParams: AuthSearchParams }) {
+  return (
+    <Suspense fallback={null}>
+      <ResolvedAuthQueryNotice searchParams={searchParams} />
+    </Suspense>
+  );
+}
+
+async function ResolvedAuthQueryNotice({ searchParams }: { searchParams: AuthSearchParams }) {
+  const params = await searchParams;
+  return <AuthNotice error={queryValue(params, "error")} success={queryValue(params, "success")} />;
 }
 
 export function queryValue(

@@ -1,14 +1,27 @@
 import Link from "next/link";
+import { Suspense } from "react";
 import { redirect } from "next/navigation";
 import { updatePassword } from "@/app/auth/actions";
-import { AuthField, AuthNotice, AuthPage, AuthSubmit, queryValue } from "@/app/auth/auth-ui";
+import { AuthField, AuthNotice, AuthPage, AuthSubmit, queryValue, type AuthSearchParams } from "@/app/auth/auth-ui";
 import { createClient } from "@/lib/supabase/server";
 
 type PageProps = {
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
+  searchParams: AuthSearchParams;
 };
 
-export default async function ResetPasswordPage({ searchParams }: PageProps) {
+export default function ResetPasswordPage({ searchParams }: PageProps) {
+  return (
+    <Suspense fallback={
+      <AuthPage title="Yeni şifre belirle">
+        <p role="status" className="text-sm text-slate-600">Şifre sıfırlama ekranı yükleniyor…</p>
+      </AuthPage>
+    }>
+      <ResetPasswordContent searchParams={searchParams} />
+    </Suspense>
+  );
+}
+
+async function ResetPasswordContent({ searchParams }: PageProps) {
   const params = await searchParams;
   const error = queryValue(params, "error");
 

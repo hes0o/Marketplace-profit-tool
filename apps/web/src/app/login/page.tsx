@@ -1,17 +1,15 @@
 import Link from "next/link";
 import { logIn } from "@/app/auth/actions";
-import { AuthField, AuthNotice, AuthPage, AuthSubmit, queryValue } from "@/app/auth/auth-ui";
+import { AuthField, AuthPage, AuthQueryNotice, AuthSubmit, type AuthSearchParams } from "@/app/auth/auth-ui";
 
 type PageProps = {
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
+  searchParams: AuthSearchParams;
 };
 
-export default async function LoginPage({ searchParams }: PageProps) {
-  const params = await searchParams;
-
+export default function LoginPage({ searchParams }: PageProps) {
   return (
     <AuthPage title="Giriş yap">
-      <AuthNotice error={queryValue(params, "error")} success={queryValue(params, "success")} />
+      <AuthQueryNotice searchParams={searchParams} />
       <form action={logIn} className="space-y-5">
         <AuthField name="email" label="E-posta" type="email" autoComplete="email" />
         <AuthField name="password" label="Şifre" type="password" autoComplete="current-password" />

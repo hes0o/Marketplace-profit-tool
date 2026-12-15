@@ -1,13 +1,26 @@
+import { Suspense } from "react";
 import { redirect } from "next/navigation";
 import { logOut } from "@/app/auth/actions";
-import { AuthNotice, queryValue } from "@/app/auth/auth-ui";
+import { AuthNotice, queryValue, type AuthSearchParams } from "@/app/auth/auth-ui";
 import { createClient } from "@/lib/supabase/server";
 
 type PageProps = {
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
+  searchParams: AuthSearchParams;
 };
 
-export default async function DashboardPage({ searchParams }: PageProps) {
+export default function DashboardPage({ searchParams }: PageProps) {
+  return (
+    <Suspense fallback={
+      <main role="status" className="mx-auto flex min-h-screen w-full max-w-3xl items-center px-6 py-12 text-slate-600">
+        Hesap bilgisi yükleniyor…
+      </main>
+    }>
+      <DashboardContent searchParams={searchParams} />
+    </Suspense>
+  );
+}
+
+async function DashboardContent({ searchParams }: PageProps) {
   const supabase = await createClient();
   const { data, error } = await supabase.auth.getUser();
   if (error || !data.user) redirect("/login");
